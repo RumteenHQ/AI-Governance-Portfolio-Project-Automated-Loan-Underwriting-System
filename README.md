@@ -16,7 +16,8 @@ My final recommendation was:
 
 > **Proceed with conditions. Meridian should not approve unrestricted production deployment until fairness testing, proxy-bias review, reason code validation, human oversight triggers, appeal procedures, vendor evidence review, monitoring thresholds, and governance committee approval are completed.**
 
-<img width="1401" height="923" alt="Screenshot 2026-05-26 at 6 32 31 PM" src="https://github.com/user-attachments/assets/c11420a3-a9d5-465d-853b-71984f6d607f" />
+<img width="1395" height="598" alt="Final" src="https://github.com/user-attachments/assets/aa01d4fa-f587-4c98-aadd-792184ceba25" />
+
 
 > **Caption:** This screenshot shows the EU AI Act FRIA summary for the Meridian Automated Loan Underwriting System, including stakeholder consultation status, flagged rights, risk score, and conditional approval recommendation. 
 
